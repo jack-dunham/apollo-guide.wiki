@@ -7,7 +7,7 @@ mkdir ~/.local
 And then the binary, header, and library directories:
 ```bash
 mkdir ~/.local/bin ~/.local/include ~/.local/lib
-```bash
+```
 To access any files in these directories (without explicitly referring to them with a full file path) they must be added to the appropriate search path. To do this, add the following to the file `.bash_profile`:
 ```bash
 export PATH=$HOME/.local/bin:$PATH
